@@ -1,0 +1,23 @@
+body {background-color: rgb(237, 235, 235);}
+.top-bar {
+    background-color: white;
+    color: black;
+    padding 10px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    z-index: 1000;
+}
+.button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: white;
+    text-decoration: none;
+    border: 1px solid #0056b3;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+}
+.button:hover {background-color: #0056b3;}
